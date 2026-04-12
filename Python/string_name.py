@@ -1,26 +1,70 @@
+# types of strings
 
-# '''This title() helps in MAKING THE first title letter of each
-# word capital
-# '''
-
-# x= "this is a string LOL"
-# name = "Ada LoveLace"
+# str1 = "this is a string"
+# str2 = 'this is also a string'
+# str3 =  '''this is also a bigger string'''
 
 
-# print(name.title())
-# print(x.title())
+# # line breaking --> \n
+# # tab space --> \t
+# str = "this is a string.\n we are creating it in python"
+# print(str)
 
-# '''This upper() and lower() helps in MAKING THE  each
-# word capital and small
-# '''
+# # concatenation (operator in strings)
+
+# s1 = "apna "
+# s2 = "kaam banta "
+# s3 = "bhaad mei jaye janta "
+# print(s1+s2+s3)
+
+# # Length of the string
+# a = "mera naam jiyaan"
+# len1 = float(len(a))
+# print(len(a))
+
+# b = "mai bara takat var"
+# len2 = len(b)
+# print(len(b))
+
+# print(type(len1), type(len2),  len1+len2)
 
 
-# print(name.upper())
-# print(name.lower())
+# # Indexing --> number position of each character of string
 
+# natraj
+# 012345
+# name = "natraj "
+# ch = name[3]
+# print(ch)
 
-first_name = "YUN"
-last_name = "Oi"
-full_name = first_name +" " +   last_name
+# Slicing --> prinitnig a specfic part of a string the first index is always includd but the ending index is never included
 
-print(full_name)
+# cutter = "natraj cutter"
+# print(cutter[1:9])
+# print(cutter[:7]) # [0:7]
+# print(cutter[7:]) # [7: len(cutter)]
+
+# #negative index
+# print(cutter[-5:-8])
+
+#STRING FUNCTIONS
+
+data = "i am studying python from apnacollege"
+
+# data = data.capitalize()
+
+# print(data.endswith(""))
+
+# print(data.capitalize())
+
+# print(data)
+
+# # print(data.title())
+
+# print(data.replace("a","l"))
+
+# print(data.replace("python","javascript"))
+
+# print(data.find("python"))
+
+print(data.count("a"))
