@@ -74,3 +74,42 @@
 # else:
 #     print("this number is not divisble by 7 --> ", sankhya)
 
+
+
+# # Q10.
+# list = [] 
+# film = input("enter your fav 1st film: ")
+# list.append(film)
+# film = input("enter your fav 2nd film: ")
+# list.append(film)
+# film = input("enter your fav 3rd film: ")
+# list.append(film)
+# print(list)
+
+# # Q11. #palindrom concept
+# list1 = [ 1, 2, 1]
+# list2 = [1,2,3]
+# copy_list = list1.copy() 
+# list1.reverse() 
+# copy_list2 = list2.copy()
+# list2.reverse()
+
+# if(copy_list == list1):
+#     print("list 1 is a palindrome")
+# else:
+#     print("list 1 is not a palindrome")
+
+
+# if(copy_list2 == list2):
+#     print("list2 is a palindrome")
+# else:
+#     print("list 2 is not a palindrome")
+
+# # Q12.
+# tuple = ("C","D","A","A","B","B","A")
+# print("No. of students with Grade A is: ", tuple.count("A"))
+
+# # Q13.
+# data = ["C","D","A","A","B","B","A"]
+# sorted_data = data.sort()
+# print("the sorted version of this data is: ", data )
