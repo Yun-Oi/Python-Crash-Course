@@ -47,9 +47,9 @@
 # #negative index
 # print(cutter[-5:-8])
 
-#STRING FUNCTIONS
+# #STRING FUNCTIONS
 
-data = "i am studying python from apnacollege"
+# data = "i am studying python from apnacollege"
 
 # data = data.capitalize()
 
@@ -59,7 +59,7 @@ data = "i am studying python from apnacollege"
 
 # print(data)
 
-# # print(data.title())
+# print(data.title())
 
 # print(data.replace("a","l"))
 
@@ -67,4 +67,4 @@ data = "i am studying python from apnacollege"
 
 # print(data.find("python"))
 
-print(data.count("a"))
+# print(data.count("a"))

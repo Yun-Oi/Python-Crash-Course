@@ -9,7 +9,7 @@ val = float(input("give some number "))
 print(type(val), val)
 print(42+val)
 
-example
+# example
 
 name = input("enter your name: ")
 umar = input("enter your age: ")
