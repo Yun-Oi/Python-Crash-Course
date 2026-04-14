@@ -113,3 +113,33 @@
 # data = ["C","D","A","A","B","B","A"]
 # sorted_data = data.sort()
 # print("the sorted version of this data is: ", data )
+
+
+# # Q14.
+# dict = {
+#     "table" : ["a piece of furniture" , "word of history"],
+#     "cat" : "a small animal"
+# }
+
+# # Q15.
+# subjects = {"python", "java", "c++" , "python", "javascript","java", "python", "java", "c++","C"}
+# print(len(subjects))
+
+# # 16.
+# scorecard = {}
+# P = int(input("enter you phy marks: "))
+# C = int(input("enter you chem marks: "))
+# M = int(input("enter you math marks: "))
+
+# scorecard["Phy"] = P
+# scorecard["Chem"] = C
+# scorecard["Math"] = M
+
+# print(scorecard)
+
+# # Q17.
+# values = {
+#     ("float", 9.0),
+#     ("int", 9)
+# }
+# print(values)
